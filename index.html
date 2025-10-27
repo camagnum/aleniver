@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alê's Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <h1>🎉 Party&Vibes 🎉</h1>
+  </nav>
+
+  <div class="container">
+
+    <section id="programacao">
+      <h2>Programação</h2>
+      <div id="eventos"></div>
+    </section>
+
+    <section id="rsvp">
+      <h2>Confirme sua presença</h2>
+      <form id="rsvpForm">
+        <input type="text" name="name" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="phone" placeholder="Telefone">
+        <input type="text" name="address" placeholder="Endereço">
+
+        <div class="selecione">
+
+          <p>Selecione os eventos:</p>
+          <div id="eventCheckboxes"></div>
+          
+          <button type="submit">Confirmar presença</button>
+        </div>
+      </form>
+      <div id="convite" class="hidden"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
